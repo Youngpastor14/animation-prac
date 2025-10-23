@@ -1,0 +1,30 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+img {
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: car;
+    animation-duration: 10s;
+    transform: rotate(360deg);
+    animation-timing-function: linear;
+    animation-delay: 3s;
+    animation-iteration-count: infinite;
+
+}
+
+@keyframes car {
+    
+    
+            
+        from{
+            transform:translate(-500px,0px)
+        }
+
+        to{
+            transform:translate(1900px,0px)
+        }
+    
+}
